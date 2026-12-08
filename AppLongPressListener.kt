@@ -28,6 +28,6 @@ class AppLongPressListener(private val context: Context) : View.OnTouchListener 
 
     override fun onTouch(v: View, event: MotionEvent): Boolean {
         gestureDetector.onTouchEvent(event)
-        return true
+        return false
     }
 }
