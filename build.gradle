@@ -3,7 +3,7 @@ plugins {
     id("org.jetbrains.kotlin.android") version "1.9.24"
 }
 
-task<Wrapper> {
+task wrapper(type: Wrapper) {
     gradleVersion = "8.5"
     distributionType = Wrapper.DistributionType.ALL
 }
