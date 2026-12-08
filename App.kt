@@ -7,7 +7,7 @@ import android.graphics.drawable.Drawable
 data class App(
     val label: String,
     val pkg: String,
-    val launch: Intent,
-    val banner: Bitmap?,
+    val launch: PendingIntent,
+    val bannerUri: Uri?,
     val icon: Drawable
 )
